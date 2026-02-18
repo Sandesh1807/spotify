@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hover Button Example</title>
+    <style>
+        .main .right .mainPack {
+            position: relative;
+            width: 300px;
+            height: 200px;
+            background-color: lightgray;
+        }
+
+        .main .right .mainPack .playbut {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        #vrButton {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="main">
+        <div class="right">
+            <div class="mainPack" id="hover">
+                <img src="hanuman.png" alt="hanuman image" width="300" height="200">
+                <div class="playbut">
+                    <button id="vrButton"><img src="playbut.svg" alt="Play Button" width="30"></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- <script>
+        const hoverDiv = document.getElementById('hover');
+        const myButton = document.getElementById('vrButton');
+
+        hoverDiv.addEventListener('mouseenter', function () {
+            myButton.style.display = 'block';
+        });
+
+        hoverDiv.addEventListener('mouseleave', function () {
+            myButton.style.display = 'none';
+        });
+    </script> -->
+
+</body>
+
+</html>
